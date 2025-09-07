@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "geom3d"
+version = "0.1.0"
+description = "3D Geometry Manipulation & Simulation utilities (transforms, interpolation, simple mesh ops)"
+authors = [{name="Aditya Niture"}]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["numpy"]
